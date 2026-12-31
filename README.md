@@ -15,6 +15,23 @@ I work with LangGraph, LangChain, MCP, RAG and Azure OpenAI.
 
 ---
 
+## Tech stack
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-005571?logo=fastapi"/>
+<img src="https://img.shields.io/badge/LangChain-0B3C5D"/>
+<img src="https://img.shields.io/badge/LangGraph-1F2937"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white"/>
+</p>
+
+---
+
 ## Featured projects
 
 ### 1. Semantic Cache Assistant
@@ -64,23 +81,6 @@ I work with LangGraph, LangChain, MCP, RAG and Azure OpenAI.
 ## Interview notes
 
 I keep my GenAI interview prep as open notes: ML, deep learning, MLOps, LLMs, RAG, agents, evaluation, and system design. [gen-ai-interview-prep](https://github.com/siddhantjain603/gen-ai-interview-prep)
-
----
-
-## Tech stack
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-005571?logo=fastapi"/>
-<img src="https://img.shields.io/badge/LangChain-0B3C5D"/>
-<img src="https://img.shields.io/badge/LangGraph-1F2937"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white"/>
-</p>
 
 ---
 
