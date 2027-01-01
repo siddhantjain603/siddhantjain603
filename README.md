@@ -90,4 +90,7 @@ I work with LangGraph, LangChain, MCP, RAG and Azure OpenAI.
 <a href="https://github.com/siddhantjain603">
   <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"/>
 </a>
+<a href="https://ai-portfolio-two-coral.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-FF7A1F?logo=vercel&logoColor=white"/>
+</a>
 </p>
