@@ -68,7 +68,7 @@ I work with LangGraph, LangChain, MCP, RAG and Azure OpenAI.
 - On a template red team (`gpt-oss-20b`), the undefended level was broken in 4 of 4 campaigns and the full defence in 0 of 4. An adaptive Gemini attacker broke two of them before I added fixes, so I report it as a limit: rule-based guards chase patterns.
 - Evaluation is on 90 synthetic resumes with a frozen dev/test split and bootstrap confidence intervals. No real resumes.
 
-[Code](https://github.com/siddhantjain603/resume-guard)
+[Live demo](https://resume-guard-vew7bvswtwgqi2naqmhwbq.streamlit.app/) · [Code](https://github.com/siddhantjain603/resume-guard)
 
 ---
 
