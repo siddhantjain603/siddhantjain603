@@ -78,12 +78,6 @@ I work with LangGraph, LangChain, MCP, RAG and Azure OpenAI.
 
 ---
 
-## Interview notes
-
-I keep my GenAI interview prep as open notes: ML, deep learning, MLOps, LLMs, RAG, agents, evaluation, and system design. [gen-ai-interview-prep](https://github.com/siddhantjain603/gen-ai-interview-prep)
-
----
-
 ## Connect
 
 <p align="left">
