@@ -7,7 +7,7 @@ Generative AI engineer building <b>retrieval, caching and guardrails</b> for LLM
 
 ## About me
 
-I'm a **Generative AI Engineer at Accenture** (Data and AI capability team), with 4 years in IT. At work I build Azure-based GenAI backends and agentic RAG pipelines.
+I'm a **Generative AI Engineer** with 4 years in IT. At work I build Azure-based GenAI backends and agentic RAG pipelines.
 
 In my own projects I try to answer one question per project **with numbers**: does this technique actually help, what does it cost, and where does it break? Each project below has an evaluation, tests and a live demo or run steps.
 
